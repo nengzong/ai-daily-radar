@@ -1,0 +1,3 @@
+delivered_at=2026-12-04 08:30:37 CST
+event=workflow_dispatch
+run=https://github.com/nengzong/ai-daily-radar/actions/runs/47236711451
