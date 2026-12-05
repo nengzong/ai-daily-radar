@@ -84,10 +84,10 @@ def parse_report_content(md_text: str) -> dict:
                 data["date"] = date_match.group(0)
             continue
 
-        # 副标题引用块: > 12 条精选 ｜ 源覆盖 31/45 ...
-        if stripped.startswith(">") and not data["subtitle"] and ("条精选" in stripped or "源覆盖" in stripped):
+        # 副标题引用块: > 共 12 条精选 ｜ 扫描 20/21 个信源 ... 或旧版 > 12 条精选 ｜ 源覆盖 ...
+        if stripped.startswith(">") and not data["subtitle"] and ("条精选" in stripped or "源覆盖" in stripped or "扫描" in stripped):
             data["subtitle"] = stripped.lstrip("> ").strip()
-            count_match = re.search(r'(\d+)\s*条精选', data["subtitle"])
+            count_match = re.search(r'(\d+)\s*条', data["subtitle"])
             if count_match:
                 data["item_count"] = int(count_match.group(1))
             continue
@@ -119,11 +119,11 @@ def parse_report_content(md_text: str) -> dict:
         sec_content_lines = sec["lines"]
         sec_text = "\n".join(sec_content_lines)
 
-        if "TL;DR" in sec_title or "今日导读" in sec_title:
+        if "TL;DR" in sec_title or "今日导读" in sec_title or "今日必看" in sec_title:
             data["tldr"] = sec_text.replace("\n", " ").strip()
 
         sec_html = render_section_content(sec_title, sec_content_lines)
-        is_tldr = "TL;DR" in sec_title
+        is_tldr = "TL;DR" in sec_title or "今日必看" in sec_title
         section_card_class = "content-card tldr-card" if is_tldr else "content-card"
 
         rendered_sections.append(f"""
@@ -156,24 +156,38 @@ def render_section_content(title: str, lines: list) -> str:
             continue
 
         item_match = re.match(r'^(?:\*\*\d+\.|\d+\.|\#{3})\s*(.+)$', stripped)
-        if item_match and ("行业动向" in title or "技术与案例" in title or "产品灵感" in title):
+        article_section_keywords = (
+            "行业动向", "技术与案例", "产品灵感", "设计动态",
+            "今日头条", "大事件", "科技热闻", "开源神器", "技术前沿", "前沿玩法",
+            "新鲜产品", "宝藏工具", "有趣玩法", "限免", "福利羊毛",
+            "深度观点", "深度好玩", "行业思考", "值得一看", "设计与体验",
+        )
+        if item_match and any(k in title for k in article_section_keywords):
             if current_item:
                 items_buf.append(current_item)
             heading_text = item_match.group(1).rstrip('*').strip()
             current_item = {
                 "title": heading_text,
+                "meta": "",
                 "summary": "",
                 "why": "",
+                "why_label": "看点",
                 "link": "",
                 "others": [],
             }
             continue
 
         if current_item:
-            if stripped.startswith("摘要：") or stripped.startswith("摘要:"):
+            if stripped.startswith("> 来源：") or stripped.startswith("> 来源:"):
+                current_item["meta"] = re.sub(r'^>\s*来源[：:]\s*', '', stripped)
+            elif stripped.startswith("摘要：") or stripped.startswith("摘要:"):
                 current_item["summary"] = re.sub(r'^摘要[：:]\s*', '', stripped)
+            elif stripped.startswith("看点：") or stripped.startswith("看点:"):
+                current_item["why"] = re.sub(r'^看点[：:]\s*', '', stripped)
+                current_item["why_label"] = "看点"
             elif stripped.startswith("为什么值得关注：") or stripped.startswith("为什么值得关注:"):
                 current_item["why"] = re.sub(r'^为什么值得关注[：:]\s*', '', stripped)
+                current_item["why_label"] = "为什么值得关注"
             elif stripped.startswith("链接：") or stripped.startswith("链接:"):
                 current_item["link"] = re.sub(r'^链接[：:]\s*', '', stripped)
             else:
@@ -199,8 +213,10 @@ def render_section_content(title: str, lines: list) -> str:
         item_cards = []
         for idx, itm in enumerate(items_buf, 1):
             title_html = parse_inline_markdown(itm["title"])
+            meta_html = f'<div class="item-other" style="color:var(--text-muted);font-size:13px;margin-bottom:8px">{parse_inline_markdown(itm["meta"])}</div>' if itm.get("meta") else ""
             summary_html = f'<div class="item-summary"><span class="badge badge-summary">摘要</span> {parse_inline_markdown(itm["summary"])}</div>' if itm["summary"] else ""
-            why_html = f'<div class="item-why"><span class="badge badge-why">为什么值得关注</span> {parse_inline_markdown(itm["why"])}</div>' if itm["why"] else ""
+            why_label = html.escape(itm.get("why_label") or "看点")
+            why_html = f'<div class="item-why"><span class="badge badge-why">{why_label}</span> {parse_inline_markdown(itm["why"])}</div>' if itm["why"] else ""
             
             link_html = ""
             if itm["link"]:
@@ -216,6 +232,7 @@ def render_section_content(title: str, lines: list) -> str:
                     <span class="item-number">#{idx}</span>
                     <h3 class="item-title">{title_html}</h3>
                 </div>
+                {meta_html}
                 {summary_html}
                 {why_html}
                 {others_html}

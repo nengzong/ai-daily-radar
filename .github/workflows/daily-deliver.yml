@@ -66,6 +66,7 @@ jobs:
           set -euo pipefail
           today="${{ steps.date.outputs.today }}"
           hhmm="${{ steps.date.outputs.hhmm }}"
+          now=$((10#$hhmm))
 
           # 查的是【远端 main 的最新状态】而不是工作区,理由同生成流水线:
           # 触发被延迟时 checkout 的是旧 SHA,看不到刚推上去的回执,会漏判成
@@ -92,9 +93,20 @@ jobs:
             exit 0
           fi
 
+          # 兜底 cron 跨日漂移拦停:2026-12-01 的 09:30 schedule 延迟 16.5 小时,
+          # 漂到次日凌晨 02:00 才触发(2026-12-02 的漂到次日 07:17),跨零点后 today 变成次日,
+          # 原逻辑只拦了 > 1000 没拦 < 0830,导致凌晨 2 点往群里推送早报。
+          # 早于 08:30 一律静默跳过且不告警(今天正常的 08:30 投递还没到)。
+          if [ "$EVENT" = "schedule" ] && [ "$now" -lt 830 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "reason=tooearly" >> "$GITHUB_OUTPUT"
+            echo "兜底 cron 跨日漂移触发($hhmm,早于 08:30),静默跳过"
+            exit 0
+          fi
+
           # 兜底 cron 漂太多的话就别推了。手动 / Worker dispatch 不受此限制:
           # 那是人或看门狗明确要求投递,时间点由触发方负责。
-          if [ "$EVENT" = "schedule" ] && [ "$hhmm" -gt 1000 ]; then
+          if [ "$EVENT" = "schedule" ] && [ "$now" -gt 1000 ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "reason=toolate" >> "$GITHUB_OUTPUT"
             echo "兜底 cron 现在才触发($hhmm),已过 10:00,不再往公司群推早报"
@@ -119,9 +131,12 @@ jobs:
           done
           echo "full=$full" >> "$GITHUB_OUTPUT"
           echo "brief=$brief" >> "$GITHUB_OUTPUT"
-          # grep -c 无匹配时会打印 0 并以 1 退出,用 || true 吞掉退出码
-          # (写成 || echo 0 会输出两行,污染 GITHUB_OUTPUT)
-          echo "count=$(grep -c '^### ' "$full" || true)" >> "$GITHUB_OUTPUT"
+          # 优先从摘要行提取真实条数(如「> 共 12 条」),提取不到再回退统计标题
+          count=$(grep -oE '共 [0-9]+ 条' "$full" | head -1 | grep -oE '[0-9]+' || true)
+          if [ -z "$count" ]; then
+            count=$(grep -c '^### ' "$full" || true)
+          fi
+          echo "count=${count:-0}" >> "$GITHUB_OUTPUT"
 
       - name: 推送钉钉
         id: dingtalk

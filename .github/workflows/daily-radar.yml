@@ -51,7 +51,9 @@ jobs:
 
       - name: 确定日期
         id: date
-        run: echo "today=$(date +%F)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "today=$(date +%F)" >> "$GITHUB_OUTPUT"
+          echo "hhmm=$(date +%H%M)" >> "$GITHUB_OUTPUT"
 
       - name: 判断今天是否已生成
         id: guard
@@ -60,6 +62,18 @@ jobs:
         run: |
           set -euo pipefail
           today="${{ steps.date.outputs.today }}"
+          hhmm="${{ steps.date.outputs.hhmm }}"
+          now=$((10#$hhmm))
+
+          # GitHub Actions 的 schedule 实测可能延迟 16~22 小时(2026-12-01 的 09:00 兜底 cron
+          # 漂到次日 00:48 才触发,跨过零点后 today 变成次日,导致半夜提前生成并在 02:00 被投递)。
+          # 兜底 schedule 只允许在北京时间 08:00 ~ 10:00 窗口内运行;窗口外一律静默跳过。
+          # Cloudflare Worker 的 workflow_dispatch 和人工手动触发不受此限制。
+          if [ "$EVENT" = "schedule" ] && { [ "$now" -lt 800 ] || [ "$now" -gt 1000 ]; }; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "兜底 schedule 触发时间异常(北京 $hhmm,不在 08:00~10:00 窗口内),判定为跨日/大幅漂移,本次跳过"
+            exit 0
+          fi
           # 兜底逻辑:定时触发时,若今天的日报已经出过了就直接跳过,避免多道 cron 重复推送。
           # 手动触发不受此限制,方便随时补跑。
           #
