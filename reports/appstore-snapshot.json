@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "note": "top-free 50",
  "regions": {
   "cn": [
@@ -30,223 +30,223 @@
    },
    {
     "rank": 6,
-    "id": "6761374913",
-    "name": "WorkBuddy - AI 办公我帮你"
-   },
-   {
-    "rank": 7,
     "id": "1605585211",
     "name": "汽水音乐 - 随时听好歌"
    },
    {
-    "rank": 8,
+    "rank": 7,
     "id": "6466733523",
     "name": "千问 - 阿里AI助手"
    },
    {
-    "rank": 9,
-    "id": "6468941332",
-    "name": "电子税务局"
-   },
-   {
-    "rank": 10,
-    "id": "1458072671",
-    "name": "剪映 - 抖音官方AI创作神器"
-   },
-   {
-    "rank": 11,
+    "rank": 8,
     "id": "1435602536",
     "name": "多闪"
    },
    {
-    "rank": 12,
+    "rank": 9,
+    "id": "1458072671",
+    "name": "剪映 - 抖音官方AI创作神器"
+   },
+   {
+    "rank": 10,
     "id": "583700738",
     "name": "中国移动（手机营业厅）"
    },
    {
-    "rank": 13,
+    "rank": 11,
+    "id": "6761374913",
+    "name": "WorkBuddy - AI 办公我帮你"
+   },
+   {
+    "rank": 12,
     "id": "6756863766",
     "name": "抖省省 - 抖音官方团购平台"
    },
    {
-    "rank": 14,
-    "id": "1436002627",
-    "name": "个人所得税"
-   },
-   {
-    "rank": 15,
+    "rank": 13,
     "id": "510909506",
     "name": "闲鱼 - 上闲鱼，赚一笔 !"
    },
    {
-    "rank": 16,
+    "rank": 14,
     "id": "554499054",
     "name": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电"
    },
    {
-    "rank": 17,
-    "id": "600273928",
-    "name": "云闪付-银行业统一移动支付App"
-   },
-   {
-    "rank": 18,
-    "id": "1500526240",
-    "name": "醒图 - 全能修图神器"
-   },
-   {
-    "rank": 19,
-    "id": "1160172628",
-    "name": "夸克-AI旗舰应用"
-   },
-   {
-    "rank": 20,
-    "id": "507097717",
-    "name": "阿里巴巴(1688)-货源批发采购进货市场"
-   },
-   {
-    "rank": 21,
-    "id": "515651240",
-    "name": "中国农业银行"
-   },
-   {
-    "rank": 22,
+    "rank": 15,
     "id": "414245413",
     "name": "京东-又好又便宜"
    },
    {
-    "rank": 23,
-    "id": "564818797",
-    "name": "铁路12306"
+    "rank": 16,
+    "id": "600273928",
+    "name": "云闪付-银行业统一移动支付App"
    },
    {
-    "rank": 24,
-    "id": "547166701",
-    "name": "百度网盘"
+    "rank": 17,
+    "id": "1500526240",
+    "name": "醒图 - 全能修图神器"
    },
    {
-    "rank": 25,
-    "id": "1468454200",
-    "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+    "rank": 18,
+    "id": "1160172628",
+    "name": "夸克-AI旗舰应用"
    },
    {
-    "rank": 26,
-    "id": "6810959713",
-    "name": "CLIFF: AI Drama"
-   },
-   {
-    "rank": 27,
-    "id": "1503466530",
-    "name": "迅雷-高速传输,网盘,4K原画"
-   },
-   {
-    "rank": 28,
+    "rank": 19,
     "id": "423084029",
     "name": "美团-问美团，都安排"
    },
    {
-    "rank": 29,
-    "id": "1484048379",
-    "name": "腾讯会议-多人实时视频会议软件"
+    "rank": 20,
+    "id": "6468941332",
+    "name": "电子税务局"
    },
    {
-    "rank": 30,
-    "id": "513836029",
-    "name": "中国电信-全国统一官方服务平台"
+    "rank": 21,
+    "id": "507097717",
+    "name": "阿里巴巴(1688)-货源批发采购进货市场"
    },
    {
-    "rank": 31,
-    "id": "388627783",
-    "name": "扫描全能王-手机扫描仪 & PDF图片转文字"
-   },
-   {
-    "rank": 32,
+    "rank": 22,
     "id": "461703208",
     "name": "高德地图-高德打车,导航公交地铁出行"
    },
    {
-    "rank": 33,
-    "id": "1039727169",
-    "name": "交管12123"
-   },
-   {
-    "rank": 34,
-    "id": "1012871328",
-    "name": "得物 - 得到美好事物"
-   },
-   {
-    "rank": 35,
-    "id": "423514795",
-    "name": "中国工商银行"
-   },
-   {
-    "rank": 36,
-    "id": "586871187",
-    "name": "UC浏览器-随心搜·畅快看"
-   },
-   {
-    "rank": 37,
-    "id": "351091731",
-    "name": "大众点评 - 吃喝玩乐指南"
-   },
-   {
-    "rank": 38,
-    "id": "333206289",
-    "name": "支付宝-你的生活伙伴"
-   },
-   {
-    "rank": 39,
-    "id": "458318329",
-    "name": "腾讯视频-《喜人奇妙夜3》独播"
-   },
-   {
-    "rank": 40,
-    "id": "6755949705",
-    "name": "夸克网盘-Live图无损，极速无广"
-   },
-   {
-    "rank": 41,
-    "id": "473225145",
-    "name": "QQ邮箱"
-   },
-   {
-    "rank": 42,
-    "id": "440948110",
-    "name": "快手"
-   },
-   {
-    "rank": 43,
-    "id": "1412534170",
-    "name": "喜茶GO"
-   },
-   {
-    "rank": 44,
+    "rank": 23,
     "id": "6760764666",
     "name": "椰子相机 - 打开就拍，拍完就发"
    },
    {
-    "rank": 45,
-    "id": "475966832",
-    "name": "同程旅行-订酒店机票火车票,低价打车"
+    "rank": 24,
+    "id": "333206289",
+    "name": "支付宝-你的生活伙伴"
    },
    {
-    "rank": 46,
+    "rank": 25,
+    "id": "1503466530",
+    "name": "迅雷-高速传输,网盘,4K原画"
+   },
+   {
+    "rank": 26,
+    "id": "547166701",
+    "name": "百度网盘"
+   },
+   {
+    "rank": 27,
+    "id": "564818797",
+    "name": "铁路12306"
+   },
+   {
+    "rank": 28,
+    "id": "1012871328",
+    "name": "得物 - 得到美好事物"
+   },
+   {
+    "rank": 29,
+    "id": "1436002627",
+    "name": "个人税费"
+   },
+   {
+    "rank": 30,
+    "id": "1468454200",
+    "name": "番茄小说 - 热门漫剧全本小说电子书阅读器"
+   },
+   {
+    "rank": 31,
+    "id": "1142110895",
+    "name": "抖音"
+   },
+   {
+    "rank": 32,
+    "id": "444934666",
+    "name": "QQ"
+   },
+   {
+    "rank": 33,
+    "id": "6810959713",
+    "name": "CLIFF: AI Drama"
+   },
+   {
+    "rank": 34,
+    "id": "1044283059",
+    "name": "拼多多 - 多多买菜，百亿补贴"
+   },
+   {
+    "rank": 35,
     "id": "590338362",
     "name": "网易云音乐-数亿音乐畅听"
    },
    {
-    "rank": 47,
+    "rank": 36,
+    "id": "440948110",
+    "name": "快手"
+   },
+   {
+    "rank": 37,
     "id": "741292507",
     "name": "小红书 - 你的生活兴趣社区"
    },
    {
-    "rank": 48,
+    "rank": 38,
+    "id": "351091731",
+    "name": "大众点评 - 吃喝玩乐指南"
+   },
+   {
+    "rank": 39,
+    "id": "513836029",
+    "name": "中国电信-全国统一官方服务平台"
+   },
+   {
+    "rank": 40,
+    "id": "586871187",
+    "name": "UC浏览器-随心搜·畅快看"
+   },
+   {
+    "rank": 41,
+    "id": "387682726",
+    "name": "淘宝-年货节！"
+   },
+   {
+    "rank": 42,
+    "id": "1441393867",
+    "name": "腾讯手游加速器-王者三角洲和平加速语音辅助"
+   },
+   {
+    "rank": 43,
+    "id": "458318329",
+    "name": "腾讯视频-《喜人奇妙夜3》独播"
+   },
+   {
+    "rank": 44,
+    "id": "1039727169",
+    "name": "交管12123"
+   },
+   {
+    "rank": 45,
     "id": "1002355194",
     "name": "转转-二手官方验"
    },
    {
+    "rank": 46,
+    "id": "736536022",
+    "name": "哔哩哔哩-弹幕番剧直播高清视频"
+   },
+   {
+    "rank": 47,
+    "id": "515651240",
+    "name": "中国农业银行"
+   },
+   {
+    "rank": 48,
+    "id": "414478124",
+    "name": "微信"
+   },
+   {
     "rank": 49,
-    "id": "1319071502",
-    "name": "今日水印相机-时间地点经纬度打卡拍照"
+    "id": "1484048379",
+    "name": "腾讯会议-多人实时视频会议软件"
    },
    {
     "rank": 50,
@@ -267,275 +267,23 @@
    },
    {
     "rank": 3,
-    "id": "6767364919",
-    "name": "Trump Accounts: Official App"
-   },
-   {
-    "rank": 4,
     "id": "6447582581",
     "name": "Netflix Game Controller"
    },
    {
+    "rank": 4,
+    "id": "6767364919",
+    "name": "Trump Accounts: Official App"
+   },
+   {
     "rank": 5,
-    "id": "1504496868",
-    "name": "tonies"
-   },
-   {
-    "rank": 6,
-    "id": "1558240027",
-    "name": "Meta AI"
-   },
-   {
-    "rank": 7,
-    "id": "1043837948",
-    "name": "Oura"
-   },
-   {
-    "rank": 8,
-    "id": "990062908",
-    "name": "Aura Frames"
-   },
-   {
-    "rank": 9,
     "id": "6741796873",
     "name": "TikTok Pro - Events"
    },
    {
-    "rank": 10,
-    "id": "1179744119",
-    "name": "Frameo"
-   },
-   {
-    "rank": 11,
-    "id": "6448311069",
-    "name": "ChatGPT"
-   },
-   {
-    "rank": 12,
-    "id": "6741686691",
-    "name": "Tin Can - Companion App"
-   },
-   {
-    "rank": 13,
-    "id": "583446403",
-    "name": "Garmin Connect™"
-   },
-   {
-    "rank": 14,
-    "id": "944011620",
-    "name": "Amazon Alexa"
-   },
-   {
-    "rank": 15,
-    "id": "1438779037",
-    "name": "Skylight App"
-   },
-   {
-    "rank": 16,
-    "id": "1364986984",
-    "name": "Bose"
-   },
-   {
-    "rank": 17,
-    "id": "1625671285",
-    "name": "Bambu Handy"
-   },
-   {
-    "rank": 18,
-    "id": "1054033219",
-    "name": "VIZIO Remote (Official)"
-   },
-   {
-    "rank": 19,
-    "id": "6473753684",
-    "name": "Claude by Anthropic"
-   },
-   {
-    "rank": 20,
-    "id": "363590051",
-    "name": "Netflix"
-   },
-   {
-    "rank": 21,
-    "id": "6754134922",
-    "name": "PineDrama - Short Dramas"
-   },
-   {
-    "rank": 22,
-    "id": "1500855883",
-    "name": "CapCut: Video & Photo Editor"
-   },
-   {
-    "rank": 23,
-    "id": "1412039719",
-    "name": "Yoto: Music, Stories, Sleep"
-   },
-   {
-    "rank": 24,
-    "id": "632064380",
-    "name": "Vinted: Pre-loved marketplace"
-   },
-   {
-    "rank": 25,
-    "id": "410896080",
-    "name": "PlayStation App"
-   },
-   {
-    "rank": 26,
-    "id": "6768593043",
-    "name": "BlinkDrama - HD Short Dramas"
-   },
-   {
-    "rank": 27,
-    "id": "1666653815",
-    "name": "HBO Max: Stream Movies & TV"
-   },
-   {
-    "rank": 28,
-    "id": "6477489729",
-    "name": "Google Gemini"
-   },
-   {
-    "rank": 29,
-    "id": "1223471316",
-    "name": "Shop: Track, Pay, Discover"
-   },
-   {
-    "rank": 30,
-    "id": "1168502924",
-    "name": "Sony | Sound Connect"
-   },
-   {
-    "rank": 31,
-    "id": "384830320",
-    "name": "Life360: Family Safety & GPS"
-   },
-   {
-    "rank": 32,
-    "id": "1583952894",
-    "name": "Fahlo Animal Tracker"
-   },
-   {
-    "rank": 33,
-    "id": "1190074407",
-    "name": "Nintendo Switch Parental Cont…"
-   },
-   {
-    "rank": 34,
-    "id": "324684580",
-    "name": "Spotify: Music and Podcasts"
-   },
-   {
-    "rank": 35,
-    "id": "422689480",
-    "name": "Gmail - Email by Google"
-   },
-   {
-    "rank": 36,
-    "id": "284815942",
-    "name": "Google"
-   },
-   {
-    "rank": 37,
-    "id": "6443686328",
-    "name": "Link to Windows"
-   },
-   {
-    "rank": 38,
-    "id": "302584613",
-    "name": "Amazon Kindle: Reading App"
-   },
-   {
-    "rank": 39,
-    "id": "1158048301",
-    "name": "Hatch Sleep"
-   },
-   {
-    "rank": 40,
-    "id": "835599320",
-    "name": "TikTok - Videos, Shop & LIVE"
-   },
-   {
-    "rank": 41,
-    "id": "297606951",
-    "name": "Amazon Shopping"
-   },
-   {
-    "rank": 42,
-    "id": "544007664",
-    "name": "YouTube"
-   },
-   {
-    "rank": 43,
-    "id": "6471528064",
-    "name": "Amazon Kids Parent Dashboard"
-   },
-   {
-    "rank": 44,
-    "id": "1488269261",
-    "name": "Whatnot: Shop, Sell, Connect"
-   },
-   {
-    "rank": 45,
-    "id": "310633997",
-    "name": "WhatsApp"
-   },
-   {
-    "rank": 46,
-    "id": "1059325444",
-    "name": "Santa Tracker - Track Santa"
-   },
-   {
-    "rank": 47,
-    "id": "389801252",
-    "name": "Instagram"
-   },
-   {
-    "rank": 48,
-    "id": "545519333",
-    "name": "Amazon Prime Video"
-   },
-   {
-    "rank": 49,
-    "id": "1484302191",
-    "name": "Segway Mobility"
-   },
-   {
-    "rank": 50,
-    "id": "1317652970",
-    "name": "Connect IQ™ Store"
-   }
-  ],
-  "jp": [
-   {
-    "rank": 1,
-    "id": "6760173601",
-    "name": "Muse from Meta"
-   },
-   {
-    "rank": 2,
-    "id": "6450705058",
-    "name": "JRA公式｜競馬・競馬アプリ・競馬予想"
-   },
-   {
-    "rank": 3,
-    "id": "1630058362",
-    "name": "はま楽"
-   },
-   {
-    "rank": 4,
-    "id": "6847555527",
-    "name": "Open Me Later"
-   },
-   {
-    "rank": 5,
-    "id": "6587576438",
-    "name": "setlog"
-   },
-   {
     "rank": 6,
-    "id": "6477489729",
-    "name": "Google Gemini"
+    "id": "990062908",
+    "name": "Aura Frames"
    },
    {
     "rank": 7,
@@ -544,203 +292,203 @@
    },
    {
     "rank": 8,
-    "id": "519131315",
-    "name": "ケンタッキーフライドチキン公式　モバイルアプリ"
+    "id": "1504496868",
+    "name": "tonies"
    },
    {
     "rank": 9,
-    "id": "1636235979",
-    "name": "ReelShort - オリジナル短尺ドラマ見放題"
+    "id": "1179744119",
+    "name": "Frameo"
    },
    {
     "rank": 10,
-    "id": "1254341709",
-    "name": "GO タクシーが呼べるアプリ - AI予約・配車・迎車・決済"
+    "id": "1558240027",
+    "name": "Meta AI"
    },
    {
     "rank": 11,
-    "id": "882477693",
-    "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題"
+    "id": "1043837948",
+    "name": "Oura"
    },
    {
     "rank": 12,
-    "id": "6471519217",
-    "name": "Bump（旧Zenly）"
+    "id": "1438779037",
+    "name": "Skylight App"
    },
    {
     "rank": 13,
-    "id": "290033990",
-    "name": "ホットペッパーグルメ"
+    "id": "544007664",
+    "name": "YouTube"
    },
    {
     "rank": 14,
+    "id": "632064380",
+    "name": "Vinted: Pre-loved marketplace"
+   },
+   {
+    "rank": 15,
+    "id": "1625671285",
+    "name": "Bambu Handy"
+   },
+   {
+    "rank": 16,
+    "id": "6754134922",
+    "name": "PineDrama - Short Dramas"
+   },
+   {
+    "rank": 17,
+    "id": "835599320",
+    "name": "TikTok - Videos, Shop & LIVE"
+   },
+   {
+    "rank": 18,
+    "id": "944011620",
+    "name": "Amazon Alexa"
+   },
+   {
+    "rank": 19,
     "id": "6473753684",
     "name": "Claude by Anthropic"
    },
    {
-    "rank": 15,
-    "id": "1190074407",
-    "name": "Nintendo みまもり Switch"
-   },
-   {
-    "rank": 16,
-    "id": "1223471316",
-    "name": "Shop：追跡・購入・発見"
-   },
-   {
-    "rank": 17,
-    "id": "6739188587",
-    "name": "Rocket Now : 出前/フードデリバリー"
-   },
-   {
-    "rank": 18,
-    "id": "1636275218",
-    "name": "IAM＜アイアム＞"
-   },
-   {
-    "rank": 19,
-    "id": "355312182",
-    "name": "Domino’s App − ドミノ・ピザのネット注文"
-   },
-   {
     "rank": 20,
-    "id": "6448176203",
-    "name": "GoodShort(グッドショート)-ショートドラマいつでも"
+    "id": "324684580",
+    "name": "Spotify: Music and Podcasts"
    },
    {
     "rank": 21,
-    "id": "6504849169",
-    "name": "NetShort - 人気短編ドラマ"
+    "id": "1500855883",
+    "name": "CapCut: Video & Photo Editor"
    },
    {
     "rank": 22,
-    "id": "983156458",
-    "name": "Microsoft Authenticator"
+    "id": "6768593043",
+    "name": "BlinkDrama - HD Short Dramas"
    },
    {
     "rank": 23,
-    "id": "1476359069",
-    "name": "マイナアプリ（旧マイナポータルアプリ）"
+    "id": "1364986984",
+    "name": "Bose"
    },
    {
     "rank": 24,
-    "id": "1434510930",
-    "name": "カラオケまねきねこ"
+    "id": "1054033219",
+    "name": "VIZIO Remote (Official)"
    },
    {
     "rank": 25,
-    "id": "1113037275",
-    "name": "スターバックス ジャパン公式モバイルアプリ"
+    "id": "1666653815",
+    "name": "HBO Max: Stream Movies & TV"
    },
    {
     "rank": 26,
-    "id": "363590051",
-    "name": "Netflix"
+    "id": "422689480",
+    "name": "Gmail - Email by Google"
    },
    {
     "rank": 27,
-    "id": "6451037644",
-    "name": "マツキヨココカラ公式アプリ"
+    "id": "6741686691",
+    "name": "Tin Can - Companion App"
    },
    {
     "rank": 28,
-    "id": "1496925861",
-    "name": "ゆうちょ通帳アプリ-銀行 アプリ"
+    "id": "284815942",
+    "name": "Google"
    },
    {
     "rank": 29,
-    "id": "1500855883",
-    "name": "CapCut：動画＆写真エディター"
-   },
-   {
-    "rank": 30,
-    "id": "830340223",
-    "name": "TVer(ティーバー) 民放公式テレビ配信サービス"
-   },
-   {
-    "rank": 31,
-    "id": "1058959277",
-    "name": "Uber Eats（ウーバーイーツ) 出前/フードデリバリー"
-   },
-   {
-    "rank": 32,
-    "id": "1523260652",
-    "name": "ふるさと納税 さとふる"
-   },
-   {
-    "rank": 33,
-    "id": "1235601864",
-    "name": "TikTok ティックトック"
-   },
-   {
-    "rank": 34,
-    "id": "6450435935",
-    "name": "郵便局公式アプリ - 荷物の配送状況の確認や再配達が簡単に"
-   },
-   {
-    "rank": 35,
-    "id": "1272481966",
-    "name": "CHARGESPOT チャージスポット スマホ充電レンタル"
-   },
-   {
-    "rank": 36,
     "id": "389801252",
     "name": "Instagram"
    },
    {
+    "rank": 30,
+    "id": "363590051",
+    "name": "Netflix"
+   },
+   {
+    "rank": 31,
+    "id": "583446403",
+    "name": "Garmin Connect™"
+   },
+   {
+    "rank": 32,
+    "id": "310633997",
+    "name": "WhatsApp"
+   },
+   {
+    "rank": 33,
+    "id": "384830320",
+    "name": "Life360: Family Safety & GPS"
+   },
+   {
+    "rank": 34,
+    "id": "6477489729",
+    "name": "Google Gemini"
+   },
+   {
+    "rank": 35,
+    "id": "297606951",
+    "name": "Amazon Shopping"
+   },
+   {
+    "rank": 36,
+    "id": "447188370",
+    "name": "Snapchat"
+   },
+   {
     "rank": 37,
-    "id": "388497605",
-    "name": "Google Authenticator"
+    "id": "1223471316",
+    "name": "Shop: Track, Pay, Discover"
    },
    {
     "rank": 38,
-    "id": "612621774",
-    "name": "ピザハット公式アプリ　宅配ピザのPizzaHut"
+    "id": "410896080",
+    "name": "PlayStation App"
    },
    {
     "rank": 39,
-    "id": "422689480",
-    "name": "Gmail - Google のメール"
+    "id": "1488269261",
+    "name": "Whatnot: Shop, Sell, Connect"
    },
    {
     "rank": 40,
-    "id": "6446901002",
-    "name": "Threads"
+    "id": "284882215",
+    "name": "Facebook"
    },
    {
     "rank": 41,
-    "id": "1416481094",
-    "name": "My SoftBank"
+    "id": "338137227",
+    "name": "Walmart: Shopping & Savings"
    },
    {
     "rank": 42,
-    "id": "1331876603",
-    "name": "Anker soundcore"
+    "id": "6504849169",
+    "name": "NetShort - Popular Dramas & TV"
    },
    {
     "rank": 43,
     "id": "535886823",
-    "name": "Google Chrome - ウェブブラウザ"
+    "name": "Google Chrome"
    },
    {
     "rank": 44,
-    "id": "1562641276",
-    "name": "セブン-イレブン マルチコピー"
+    "id": "585027354",
+    "name": "Google Maps"
    },
    {
     "rank": 45,
-    "id": "1435783608",
-    "name": "PayPay"
+    "id": "429047995",
+    "name": "Pinterest"
    },
    {
     "rank": 46,
-    "id": "284815942",
-    "name": "Google アプリ"
+    "id": "719972451",
+    "name": "DoorDash: Food, Grocery, More"
    },
    {
     "rank": 47,
-    "id": "1552990335",
-    "name": "かんたんnetprint－セブン‐イレブンでかんたん印刷"
+    "id": "1158048301",
+    "name": "Hatch Sleep"
    },
    {
     "rank": 48,
@@ -749,13 +497,265 @@
    },
    {
     "rank": 49,
+    "id": "6445905219",
+    "name": "DramaBox - Stream Drama Shorts"
+   },
+   {
+    "rank": 50,
+    "id": "1636235979",
+    "name": "ReelShort - Stream Drama & TV"
+   }
+  ],
+  "jp": [
+   {
+    "rank": 1,
+    "id": "6450705058",
+    "name": "JRA公式｜競馬・競馬アプリ・競馬予想"
+   },
+   {
+    "rank": 2,
+    "id": "6760173601",
+    "name": "Muse from Meta"
+   },
+   {
+    "rank": 3,
+    "id": "1630058362",
+    "name": "はま楽"
+   },
+   {
+    "rank": 4,
+    "id": "6587576438",
+    "name": "setlog"
+   },
+   {
+    "rank": 5,
+    "id": "1636235979",
+    "name": "ReelShort - オリジナル短尺ドラマ見放題"
+   },
+   {
+    "rank": 6,
+    "id": "6477489729",
+    "name": "Google Gemini"
+   },
+   {
+    "rank": 7,
+    "id": "6448311069",
+    "name": "ChatGPT"
+   },
+   {
+    "rank": 8,
+    "id": "1254341709",
+    "name": "GO タクシーが呼べるアプリ - AI予約・配車・迎車・決済"
+   },
+   {
+    "rank": 9,
+    "id": "464562684",
+    "name": "netkeiba ネットケイバ"
+   },
+   {
+    "rank": 10,
+    "id": "1636275218",
+    "name": "IAM＜アイアム＞"
+   },
+   {
+    "rank": 11,
+    "id": "882477693",
+    "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題"
+   },
+   {
+    "rank": 12,
+    "id": "6448176203",
+    "name": "GoodShort(グッドショート)-ショートドラマいつでも"
+   },
+   {
+    "rank": 13,
+    "id": "1455195128",
+    "name": "WINTICKET（ウィンチケット）-競輪/オートレース予想"
+   },
+   {
+    "rank": 14,
+    "id": "290033990",
+    "name": "ホットペッパーグルメ"
+   },
+   {
+    "rank": 15,
+    "id": "6471519217",
+    "name": "Bump（旧Zenly）"
+   },
+   {
+    "rank": 16,
+    "id": "363590051",
+    "name": "Netflix"
+   },
+   {
+    "rank": 17,
+    "id": "1523260652",
+    "name": "ふるさと納税 さとふる"
+   },
+   {
+    "rank": 18,
+    "id": "6504849169",
+    "name": "NetShort - 人気短編ドラマ"
+   },
+   {
+    "rank": 19,
+    "id": "6473753684",
+    "name": "Claude by Anthropic"
+   },
+   {
+    "rank": 20,
+    "id": "6739188587",
+    "name": "Rocket Now : 出前/フードデリバリー"
+   },
+   {
+    "rank": 21,
+    "id": "1223471316",
+    "name": "Shop：追跡・購入・発見"
+   },
+   {
+    "rank": 22,
+    "id": "1113037275",
+    "name": "スターバックス ジャパン公式モバイルアプリ"
+   },
+   {
+    "rank": 23,
+    "id": "6451037644",
+    "name": "マツキヨココカラ公式アプリ"
+   },
+   {
+    "rank": 24,
+    "id": "1416481094",
+    "name": "My SoftBank"
+   },
+   {
+    "rank": 25,
+    "id": "6847555527",
+    "name": "Open Me Later"
+   },
+   {
+    "rank": 26,
+    "id": "1434510930",
+    "name": "カラオケまねきねこ"
+   },
+   {
+    "rank": 27,
+    "id": "519131315",
+    "name": "ケンタッキーフライドチキン公式　モバイルアプリ"
+   },
+   {
+    "rank": 28,
+    "id": "1435783608",
+    "name": "PayPay"
+   },
+   {
+    "rank": 29,
+    "id": "1500855883",
+    "name": "CapCut：動画＆写真エディター"
+   },
+   {
+    "rank": 30,
+    "id": "422689480",
+    "name": "Gmail - Google のメール"
+   },
+   {
+    "rank": 31,
+    "id": "1476359069",
+    "name": "マイナアプリ（旧マイナポータルアプリ）"
+   },
+   {
+    "rank": 32,
+    "id": "1272481966",
+    "name": "CHARGESPOT チャージスポット スマホ充電レンタル"
+   },
+   {
+    "rank": 33,
+    "id": "535886823",
+    "name": "Google Chrome - ウェブブラウザ"
+   },
+   {
+    "rank": 34,
+    "id": "830340223",
+    "name": "TVer(ティーバー) 民放公式テレビ配信サービス"
+   },
+   {
+    "rank": 35,
+    "id": "1235601864",
+    "name": "TikTok ティックトック"
+   },
+   {
+    "rank": 36,
+    "id": "1058959277",
+    "name": "Uber Eats（ウーバーイーツ) 出前/フードデリバリー"
+   },
+   {
+    "rank": 37,
+    "id": "504542019",
+    "name": "ジーユー"
+   },
+   {
+    "rank": 38,
+    "id": "6446901002",
+    "name": "Threads"
+   },
+   {
+    "rank": 39,
+    "id": "1001883210",
+    "name": "majica～電子マネー公式アプリ～"
+   },
+   {
+    "rank": 40,
+    "id": "1446075923",
+    "name": "Disney+"
+   },
+   {
+    "rank": 41,
+    "id": "284815942",
+    "name": "Google アプリ"
+   },
+   {
+    "rank": 42,
+    "id": "1190074407",
+    "name": "Nintendo みまもり Switch"
+   },
+   {
+    "rank": 43,
+    "id": "1523009390",
+    "name": "はま寿司"
+   },
+   {
+    "rank": 44,
+    "id": "1527218749",
+    "name": "KAUCHE（カウシェ） - ショッピングアプリ"
+   },
+   {
+    "rank": 45,
+    "id": "1496925861",
+    "name": "ゆうちょ通帳アプリ-銀行 アプリ"
+   },
+   {
+    "rank": 46,
+    "id": "333903271",
+    "name": "X"
+   },
+   {
+    "rank": 47,
+    "id": "389801252",
+    "name": "Instagram"
+   },
+   {
+    "rank": 48,
     "id": "324684580",
     "name": "Spotify: 音楽とポッドキャスト"
    },
    {
+    "rank": 49,
+    "id": "1542920778",
+    "name": "ahamo（アハモ）"
+   },
+   {
     "rank": 50,
-    "id": "1563102530",
-    "name": "M3デジカルスマート診察券"
+    "id": "585027354",
+    "name": "Google マップ"
    }
   ],
   "gb": [
@@ -766,248 +766,248 @@
    },
    {
     "rank": 2,
-    "id": "1504496868",
-    "name": "tonies"
-   },
-   {
-    "rank": 3,
-    "id": "583446403",
-    "name": "Garmin Connect™"
-   },
-   {
-    "rank": 4,
     "id": "1666653815",
     "name": "HBO Max: Watch Movies & TV"
    },
    {
-    "rank": 5,
-    "id": "944011620",
-    "name": "Amazon Alexa"
+    "rank": 3,
+    "id": "1504496868",
+    "name": "tonies"
    },
    {
-    "rank": 6,
+    "rank": 4,
     "id": "6760173601",
     "name": "Muse from Meta"
    },
    {
-    "rank": 7,
-    "id": "1168502924",
-    "name": "Sony | Sound Connect"
-   },
-   {
-    "rank": 8,
-    "id": "6762010774",
-    "name": "CrownCards - Trading Cards"
-   },
-   {
-    "rank": 9,
-    "id": "1043837948",
-    "name": "Oura"
-   },
-   {
-    "rank": 10,
-    "id": "1179744119",
-    "name": "Frameo"
-   },
-   {
-    "rank": 11,
-    "id": "6448311069",
-    "name": "ChatGPT"
-   },
-   {
-    "rank": 12,
-    "id": "1592740556",
-    "name": "Fun Print"
-   },
-   {
-    "rank": 13,
-    "id": "1317652970",
-    "name": "Connect IQ™ Store"
-   },
-   {
-    "rank": 14,
-    "id": "1412039719",
-    "name": "Yoto: Music, Stories, Sleep"
-   },
-   {
-    "rank": 15,
-    "id": "302584613",
-    "name": "Amazon Kindle: Reading App"
-   },
-   {
-    "rank": 16,
-    "id": "410896080",
-    "name": "PlayStation App"
-   },
-   {
-    "rank": 17,
-    "id": "1190074407",
-    "name": "Nintendo Switch Parental Cont…"
-   },
-   {
-    "rank": 18,
-    "id": "993135524",
-    "name": "MyDyson™"
-   },
-   {
-    "rank": 19,
-    "id": "6473753684",
-    "name": "Claude by Anthropic"
-   },
-   {
-    "rank": 20,
-    "id": "6471528064",
-    "name": "Amazon Kids Parent Dashboard"
-   },
-   {
-    "rank": 21,
+    "rank": 5,
     "id": "310633997",
     "name": "WhatsApp"
    },
    {
-    "rank": 22,
-    "id": "1364986984",
-    "name": "Bose"
+    "rank": 6,
+    "id": "944011620",
+    "name": "Amazon Alexa"
    },
    {
-    "rank": 23,
-    "id": "1625671285",
-    "name": "Bambu Handy"
+    "rank": 7,
+    "id": "6762010774",
+    "name": "CrownCards - Trading Cards"
    },
    {
-    "rank": 24,
-    "id": "1059325444",
-    "name": "Santa Tracker - Track Santa"
+    "rank": 8,
+    "id": "583446403",
+    "name": "Garmin Connect™"
    },
    {
-    "rank": 25,
-    "id": "1018640620",
-    "name": "One4all Gift Cards"
+    "rank": 9,
+    "id": "6448311069",
+    "name": "ChatGPT"
    },
    {
-    "rank": 26,
-    "id": "324684580",
-    "name": "Spotify: Music and Podcasts"
+    "rank": 10,
+    "id": "544007664",
+    "name": "YouTube"
    },
    {
-    "rank": 27,
-    "id": "1488269261",
-    "name": "Whatnot: Shop, Sell, Connect"
-   },
-   {
-    "rank": 28,
-    "id": "990062908",
-    "name": "Aura Frames"
-   },
-   {
-    "rank": 29,
-    "id": "1500855883",
-    "name": "CapCut: Video & Photo Editor"
-   },
-   {
-    "rank": 30,
-    "id": "6477489729",
-    "name": "Google Gemini"
-   },
-   {
-    "rank": 31,
-    "id": "736179781",
-    "name": "XBOX"
-   },
-   {
-    "rank": 32,
-    "id": "1558240027",
-    "name": "Meta AI"
-   },
-   {
-    "rank": 33,
-    "id": "406675149",
-    "name": "The National Lottery: Official"
-   },
-   {
-    "rank": 34,
-    "id": "384830320",
-    "name": "Life360: Family Safety & GPS"
-   },
-   {
-    "rank": 35,
-    "id": "6737119425",
-    "name": "GOV.UK One Login"
-   },
-   {
-    "rank": 36,
-    "id": "462638897",
-    "name": "Google Health (Fitbit)"
-   },
-   {
-    "rank": 37,
-    "id": "547951480",
-    "name": "ZARA"
-   },
-   {
-    "rank": 38,
-    "id": "422689480",
-    "name": "Gmail - Email by Google"
-   },
-   {
-    "rank": 39,
-    "id": "1486159728",
-    "name": "LEGO® Builder: 3D Instructions"
-   },
-   {
-    "rank": 40,
-    "id": "368677368",
-    "name": "Uber: Rides, eats, and more"
-   },
-   {
-    "rank": 41,
-    "id": "6443686328",
-    "name": "Link to Windows"
-   },
-   {
-    "rank": 42,
-    "id": "1222822904",
-    "name": "SmartThings"
-   },
-   {
-    "rank": 43,
-    "id": "1583952894",
-    "name": "Fahlo Animal Tracker"
-   },
-   {
-    "rank": 44,
-    "id": "284815942",
-    "name": "Google - More ways to search"
-   },
-   {
-    "rank": 45,
-    "id": "1431720653",
-    "name": "DJI Mimo"
-   },
-   {
-    "rank": 46,
-    "id": "675033630",
-    "name": "Bolt: Request a Ride"
-   },
-   {
-    "rank": 47,
-    "id": "1223471316",
-    "name": "Shop: Track, Pay, Discover"
-   },
-   {
-    "rank": 48,
+    "rank": 11,
     "id": "835599320",
     "name": "TikTok - Videos, Music & LIVE"
    },
    {
-    "rank": 49,
+    "rank": 12,
+    "id": "324684580",
+    "name": "Spotify: Music and Podcasts"
+   },
+   {
+    "rank": 13,
+    "id": "1179744119",
+    "name": "Frameo"
+   },
+   {
+    "rank": 14,
+    "id": "447188370",
+    "name": "Snapchat: Chat with friends"
+   },
+   {
+    "rank": 15,
+    "id": "6736520796",
+    "name": "Omaze"
+   },
+   {
+    "rank": 16,
+    "id": "1168502924",
+    "name": "Sony | Sound Connect"
+   },
+   {
+    "rank": 17,
+    "id": "6473753684",
+    "name": "Claude by Anthropic"
+   },
+   {
+    "rank": 18,
+    "id": "422689480",
+    "name": "Gmail - Email by Google"
+   },
+   {
+    "rank": 19,
+    "id": "1500855883",
+    "name": "CapCut: Video & Photo Editor"
+   },
+   {
+    "rank": 20,
+    "id": "284815942",
+    "name": "Google - More ways to search"
+   },
+   {
+    "rank": 21,
+    "id": "384830320",
+    "name": "Life360: Family Safety & GPS"
+   },
+   {
+    "rank": 22,
+    "id": "1018640620",
+    "name": "One4all Gift Cards"
+   },
+   {
+    "rank": 23,
+    "id": "1488269261",
+    "name": "Whatnot: Shop, Sell, Connect"
+   },
+   {
+    "rank": 24,
+    "id": "389801252",
+    "name": "Instagram"
+   },
+   {
+    "rank": 25,
+    "id": "632064380",
+    "name": "Vinted: Shop & sell pre-loved"
+   },
+   {
+    "rank": 26,
+    "id": "1317652970",
+    "name": "Connect IQ™ Store"
+   },
+   {
+    "rank": 27,
+    "id": "368677368",
+    "name": "Uber: Rides, eats, and more"
+   },
+   {
+    "rank": 28,
+    "id": "6477489729",
+    "name": "Google Gemini"
+   },
+   {
+    "rank": 29,
+    "id": "406675149",
+    "name": "The National Lottery: Official"
+   },
+   {
+    "rank": 30,
+    "id": "6737119425",
+    "name": "GOV.UK One Login"
+   },
+   {
+    "rank": 31,
+    "id": "410896080",
+    "name": "PlayStation App"
+   },
+   {
+    "rank": 32,
+    "id": "302584613",
+    "name": "Amazon Kindle: Reading App"
+   },
+   {
+    "rank": 33,
     "id": "335187483",
     "name": "Amazon Shopping"
    },
    {
+    "rank": 34,
+    "id": "284882215",
+    "name": "Facebook"
+   },
+   {
+    "rank": 35,
+    "id": "990062908",
+    "name": "Aura Frames"
+   },
+   {
+    "rank": 36,
+    "id": "993135524",
+    "name": "MyDyson™"
+   },
+   {
+    "rank": 37,
+    "id": "6514312894",
+    "name": "FlickReels - AI Story & Drama"
+   },
+   {
+    "rank": 38,
+    "id": "1486159728",
+    "name": "LEGO® Builder: 3D Instructions"
+   },
+   {
+    "rank": 39,
+    "id": "1412039719",
+    "name": "Yoto: Music, Stories, Sleep"
+   },
+   {
+    "rank": 40,
+    "id": "535886823",
+    "name": "Google Chrome"
+   },
+   {
+    "rank": 41,
+    "id": "1043837948",
+    "name": "Oura"
+   },
+   {
+    "rank": 42,
+    "id": "547951480",
+    "name": "ZARA"
+   },
+   {
+    "rank": 43,
+    "id": "1625671285",
+    "name": "Bambu Handy"
+   },
+   {
+    "rank": 44,
+    "id": "585027354",
+    "name": "Google Maps"
+   },
+   {
+    "rank": 45,
+    "id": "1052238659",
+    "name": "Monzo Bank - Mobile Banking"
+   },
+   {
+    "rank": 46,
+    "id": "690602681",
+    "name": "JD Sports: Clothing & Shoes"
+   },
+   {
+    "rank": 47,
+    "id": "1592740556",
+    "name": "Fun Print"
+   },
+   {
+    "rank": 48,
+    "id": "363590051",
+    "name": "Netflix"
+   },
+   {
+    "rank": 49,
+    "id": "429047995",
+    "name": "Pinterest: Lifestyle Ideas"
+   },
+   {
     "rank": 50,
-    "id": "632064380",
-    "name": "Vinted: Shop & sell pre-loved"
+    "id": "1223471316",
+    "name": "Shop: Track, Pay, Discover"
    }
   ],
   "hk": [
@@ -1023,23 +1023,23 @@
    },
    {
     "rank": 3,
-    "id": "6825611661",
-    "name": "Google Antigravity"
-   },
-   {
-    "rank": 4,
     "id": "6477489729",
     "name": "Google Gemini"
    },
    {
+    "rank": 4,
+    "id": "6451407032",
+    "name": "紅果短劇 - 好內容多品類隨心看"
+   },
+   {
     "rank": 5,
-    "id": "1666653815",
-    "name": "HBO Max：串流播放電視節目和電影"
+    "id": "6825611661",
+    "name": "Google Antigravity"
    },
    {
     "rank": 6,
-    "id": "6451407032",
-    "name": "紅果短劇 - 好內容多品類隨心看"
+    "id": "1666653815",
+    "name": "HBO Max：串流播放電視節目和電影"
    },
    {
     "rank": 7,
@@ -1048,63 +1048,63 @@
    },
    {
     "rank": 8,
-    "id": "6830424225",
-    "name": "Omart 倉儲式購物平台｜高性價比日常選品倉庫"
-   },
-   {
-    "rank": 9,
     "id": "1134784923",
     "name": "快喵VPN加速器 - 高速 安全 無限流量VPN"
    },
    {
-    "rank": 10,
-    "id": "1517062289",
-    "name": "bilibili-追番追劇彈幕"
-   },
-   {
-    "rank": 11,
-    "id": "423084029",
-    "name": "美团-美好生活小幫手"
-   },
-   {
-    "rank": 12,
-    "id": "1636235979",
-    "name": "ReelShort - 全網熱門短劇盡情觀賞"
-   },
-   {
-    "rank": 13,
+    "rank": 9,
     "id": "333903271",
     "name": "X（前身為Twitter）"
    },
    {
+    "rank": 10,
+    "id": "423084029",
+    "name": "美团-美好生活小幫手"
+   },
+   {
+    "rank": 11,
+    "id": "1517062289",
+    "name": "bilibili-追番追劇彈幕"
+   },
+   {
+    "rank": 12,
+    "id": "6830424225",
+    "name": "Omart 倉儲式購物平台｜高性價比日常選品倉庫"
+   },
+   {
+    "rank": 13,
+    "id": "1636235979",
+    "name": "ReelShort - 全網熱門短劇盡情觀賞"
+   },
+   {
     "rank": 14,
-    "id": "6740909540",
-    "name": "Manus AI"
-   },
-   {
-    "rank": 15,
-    "id": "6459478672",
-    "name": "豆包 - 生活工作 AI 助手"
-   },
-   {
-    "rank": 16,
-    "id": "461703208",
-    "name": "高德地圖-導航巴士地鐵出行，高德打車"
-   },
-   {
-    "rank": 17,
     "id": "686449807",
     "name": "Telegram Messenger"
    },
    {
+    "rank": 15,
+    "id": "6740909540",
+    "name": "Manus AI"
+   },
+   {
+    "rank": 16,
+    "id": "6459478672",
+    "name": "豆包 - 生活工作 AI 助手"
+   },
+   {
+    "rank": 17,
+    "id": "461703208",
+    "name": "高德地圖-導航巴士地鐵出行，高德打車"
+   },
+   {
     "rank": 18,
-    "id": "1590998870",
-    "name": "香港e-道"
+    "id": "351091731",
+    "name": "大衆點評 - 吃喝玩樂指南"
    },
    {
     "rank": 19,
-    "id": "351091731",
-    "name": "大衆點評 - 吃喝玩樂指南"
+    "id": "284815942",
+    "name": "Google"
    },
    {
     "rank": 20,
@@ -1113,18 +1113,18 @@
    },
    {
     "rank": 21,
-    "id": "284815942",
-    "name": "Google"
+    "id": "422689480",
+    "name": "Gmail - Google 推出的電子郵件服務"
    },
    {
     "rank": 22,
-    "id": "554499054",
-    "name": "滴滴-DiDi香港優惠Call車的士Taxi"
+    "id": "1590998870",
+    "name": "香港e-道"
    },
    {
     "rank": 23,
-    "id": "422689480",
-    "name": "Gmail - Google 推出的電子郵件服務"
+    "id": "544007664",
+    "name": "YouTube"
    },
    {
     "rank": 24,
@@ -1133,33 +1133,33 @@
    },
    {
     "rank": 25,
-    "id": "1500855883",
-    "name": "CapCut：影片與照片編輯器"
-   },
-   {
-    "rank": 26,
     "id": "1210638245",
     "name": "AlipayHK (支付寶香港)"
    },
    {
-    "rank": 27,
-    "id": "564818797",
-    "name": "铁路12306"
-   },
-   {
-    "rank": 28,
+    "rank": 26,
     "id": "310633997",
     "name": "WhatsApp"
    },
    {
+    "rank": 27,
+    "id": "554499054",
+    "name": "滴滴-DiDi香港優惠Call車的士Taxi"
+   },
+   {
+    "rank": 28,
+    "id": "741292507",
+    "name": "小紅書 – 你的生活興趣社區"
+   },
+   {
     "rank": 29,
-    "id": "6798105531",
-    "name": "Jollibee HK"
+    "id": "1500855883",
+    "name": "CapCut：影片與照片編輯器"
    },
    {
     "rank": 30,
-    "id": "6446901002",
-    "name": "Threads"
+    "id": "6504849169",
+    "name": "NetShort - 熱門短劇盡情觀賞"
    },
    {
     "rank": 31,
@@ -1168,98 +1168,98 @@
    },
    {
     "rank": 32,
-    "id": "544007664",
-    "name": "YouTube"
-   },
-   {
-    "rank": 33,
-    "id": "333206289",
-    "name": "支付宝 - 生活好，支付宝"
-   },
-   {
-    "rank": 34,
     "id": "535886823",
     "name": "Google Chrome"
    },
    {
-    "rank": 35,
-    "id": "741292507",
-    "name": "小紅書 – 你的生活興趣社區"
+    "rank": 33,
+    "id": "6446901002",
+    "name": "Threads"
    },
    {
-    "rank": 36,
-    "id": "6504849169",
-    "name": "NetShort - 熱門短劇盡情觀賞"
-   },
-   {
-    "rank": 37,
-    "id": "368677368",
-    "name": "優步 - 隨時預約搭乘計程車"
-   },
-   {
-    "rank": 38,
-    "id": "1044283059",
-    "name": "拼多多 - 多多买菜，百亿补贴"
-   },
-   {
-    "rank": 39,
-    "id": "6754863346",
-    "name": "and ST HK"
-   },
-   {
-    "rank": 40,
+    "rank": 34,
     "id": "414478124",
     "name": "WeChat"
    },
    {
-    "rank": 41,
-    "id": "6752922875",
-    "name": "Tabelog Japan－日本餐廳探索、訂位與評價"
+    "rank": 35,
+    "id": "1044283059",
+    "name": "拼多多 - 多多买菜，百亿补贴"
    },
    {
-    "rank": 42,
+    "rank": 36,
+    "id": "333206289",
+    "name": "支付宝 - 生活好，支付宝"
+   },
+   {
+    "rank": 37,
+    "id": "564818797",
+    "name": "铁路12306"
+   },
+   {
+    "rank": 38,
     "id": "1438421140",
     "name": "Pie VAT"
    },
    {
-    "rank": 43,
-    "id": "6468945008",
-    "name": "heytea"
-   },
-   {
-    "rank": 44,
-    "id": "693120896",
-    "name": "Global Blue - Shop Tax Free"
-   },
-   {
-    "rank": 45,
-    "id": "1440803468",
-    "name": "信和集團 - S⁺ 獎賞"
-   },
-   {
-    "rank": 46,
-    "id": "1662451643",
-    "name": "Keeta - 外賣送遞及自取"
-   },
-   {
-    "rank": 47,
+    "rank": 39,
     "id": "447188370",
     "name": "Snapchat：與好友聊天"
    },
    {
-    "rank": 48,
+    "rank": 40,
+    "id": "284882215",
+    "name": "Facebook"
+   },
+   {
+    "rank": 41,
+    "id": "693120896",
+    "name": "Global Blue - Shop Tax Free"
+   },
+   {
+    "rank": 42,
+    "id": "1662451643",
+    "name": "Keeta - 外賣送遞及自取"
+   },
+   {
+    "rank": 43,
     "id": "585027354",
     "name": "Google 地圖"
    },
    {
+    "rank": 44,
+    "id": "6752922875",
+    "name": "Tabelog Japan－日本餐廳探索、訂位與評價"
+   },
+   {
+    "rank": 45,
+    "id": "368677368",
+    "name": "優步 - 隨時預約搭乘計程車"
+   },
+   {
+    "rank": 46,
+    "id": "1440803468",
+    "name": "信和集團 - S⁺ 獎賞"
+   },
+   {
+    "rank": 47,
+    "id": "681752345",
+    "name": "Trip.com - 酒店機票高鐵預訂平台"
+   },
+   {
+    "rank": 48,
+    "id": "6798105531",
+    "name": "Jollibee HK"
+   },
+   {
     "rank": 49,
-    "id": "1077550649",
-    "name": "香港迪士尼樂園"
+    "id": "414245413",
+    "name": "京東-又好又便宜"
    },
    {
     "rank": 50,
-    "id": "284882215",
-    "name": "Facebook"
+    "id": "6670430706",
+    "name": "DramaWave- 熱門短劇/日劇/韓劇，復仇逆襲精彩絕倫"
    }
   ]
  }
