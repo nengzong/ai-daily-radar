@@ -1,0 +1,4 @@
+alerted_at=2026-12-29 07:51:58 CST
+channel=dingtalk
+title=⚠️ AI 日报失败 2026-12-29
+run=https://github.com/nengzong/ai-daily-radar/actions/runs/52411754593
